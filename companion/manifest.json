@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "tvone-corio",
+	"name": "tvone-corio",
+	"shortname": "Corio",
+	"description": "Controls tvONE CORIO2 (C2) video scalers",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-tvone-corio.git",
+	"bugs": "https://github.com/bitfocus/companion-module-tvone-corio/issues",
+	"maintainers": [
+		{
+			"name": "Peter Daniel"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "tvONE",
+	"products": ["CORIO2 C2-2855", "CORIO2 C2-2755", "CORIO2 C2-2655"],
+	"keywords": ["Video scaler", "Video converter"]
+}
